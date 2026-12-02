@@ -1,4 +1,49 @@
-# CINEMA DNA
+# CINEMA DNA｜梵想美学 · 电影感图像生成、分镜与视频提示词 Skill
+
+**Cinematic Image Generation · Storyboards · AI Directing · Video Generation Planning**
+
+[English guide](README_EN.md) · [原作者仓库 / Original repository](https://github.com/dacnay816y62-hub/cinema-dna-21x9x3) · [Skill 规则](SKILL.md) · [快速开始](#快速开始)
+
+**FANTASY / 梵想美学** 为图像生成与视频生成前期创作设计的导演型 Agent Skill。把一句故事、人物、场景或参考图，转为电影感静帧、三联 / 九镜分镜，以及完整中文视频提示词；把构图、机位、光线、色彩、胶片质感和镜头连续性组织到同一条创作流程中。
+
+CINEMA DNA is an Agent Skill for cinematic image generation, storyboards, shot lists, AI directing, cinematography and video-generation planning. It turns a story or reference into cinematic stills and reusable video prompts, with continuity checks and an optional HTML workspace.
+
+## 你可以用它做什么
+
+| 你要找的能力 | CINEMA DNA 对应的工作 |
+| --- | --- |
+| **图像生成 / 图片生成 / 生图** | 设计电影静帧和关键画面，按所在环境可用的图像后端逐镜生成 |
+| **视频生成 / 图生视频** | 组织分镜、动作、运镜、光影和声音提示词；实际生成视频需明确要求与可用后端 |
+| **电影感 / 电影画面** | 通过观看位置、人物关系、实际光源和色彩分布设计画面 |
+| **分镜 / 故事板 / 九宫格** | 单帧、三联或九镜故事板，保留可单独修改的源图 |
+| **导演 / AI 导演 / 运镜** | 设计机位、景别、人物调度、摄影机路径和镜头衔接 |
+| **影视 / 短片前期** | 将剧情与人物、场景、道具资产组织成可执行的镜头方案 |
+| **滤镜 / 胶片质感 / 色彩风格** | 把电影感滤镜需求转成光线、色彩、颗粒和材质的视觉设计；不附带 LUT 或独立滤镜引擎 |
+
+技能负责创作判断、提示词与生成编排；图像或视频生成由所在环境提供的实际模型完成。仅需要提示词时可以直接说明，不会因此自动生成媒体。当前视频提示词默认以中文交付；重点适配 Seedance 2.5，其他后端按实际能力调整。
+
+## 30 秒开始
+
+已安装后，可以直接说：
+
+```text
+使用 $cinema-dna-21x9x3。
+把“清晨，一位旅人隔着车窗看见即将离开的家乡”设计成三个连续电影镜头。
+先给完整中文提示词，写清导演构图、运镜、光线、胶片质感与镜头衔接。
+```
+
+通过 skills CLI 安装时，可明确指定此 Skill：
+
+```bash
+npx skills add dacnay816y62-hub/cinema-dna-21x9x3 --skill cinema-dna-21x9x3
+```
+
+也可[下载仓库 ZIP](https://github.com/dacnay816y62-hub/cinema-dna-21x9x3/archive/refs/heads/main.zip)，按所用助手的技能规则安装。安装和调用标识保持为 `cinema-dna-21x9x3`。
+
+**原作者与项目对应：FANTASY / 梵想美学 → CINEMA DNA → [dacnay816y62-hub/cinema-dna-21x9x3](https://github.com/dacnay816y62-hub/cinema-dna-21x9x3)**。安装与版本更新请优先使用该原始仓库；其他目录可能展示不同时间的副本。
+
+---
+
 
 > **即梦版已提供：** [下载即梦技能 ZIP](https://github.com/dacnay816y62-hub/cinema-dna-21x9x3/releases/download/jimeng-v1.0.0/cinema-dna-21x9x3-jimeng-v1.0.0.zip) · [查看即梦版说明](https://github.com/dacnay816y62-hub/cinema-dna-21x9x3/blob/main/jimeng/README.md)。上传即梦请使用此专用 ZIP；原版技能继续保留。
 
@@ -354,3 +399,4 @@ Skill 帮助组织视觉判断和模型工具。好的剧本与好的画面共�
 **[浏览全部视觉 Skills](https://github.com/dacnay816y62-hub?tab=repositories)** · [Fantasy Movie Poster](https://github.com/dacnay816y62-hub/fantasy-movie-poster-skill) · [Character Casting Studio](https://github.com/dacnay816y62-hub/character-casting-studio-skill)
 
 本地技能目录与加载方式参见 [OpenAI 官方 Skills 文档](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)。
+

@@ -1,5 +1,6 @@
 interface:
-  display_name: "电影感 3.2.3 — 分镜与中文提示词"
+  display_name: "梵想美学 CINEMA DNA｜电影感分镜"
   icon_large: "./assets/fantasy-brand/fantasy-logo.png"
-  short_description: "保留原画风与连续分镜，按固定九栏交付完整中文视频提示词及可复制网页工作台"
-  default_prompt: "使用 $cinema-dna-21x9x3，保留我的剧情与参考画风，按剧情拆段并填写固定九栏的全中文视频提示词；需要文件时交付完整文本与可复制网页，不自动生成媒体。"
+  short_description: "电影感图像生成、影视分镜与视频提示词，结合导演构图、运镜、胶片质感和色彩设计"
+  default_prompt: "使用 $cinema-dna-21x9x3，为我的故事设计电影感分镜，保留剧情与参考画风，结合导演构图、光线和胶片质感，给出完整中文视频提示词；仅在我要求时生成媒体。"
+
